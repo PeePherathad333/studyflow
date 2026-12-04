@@ -9,7 +9,7 @@ manage assignments, programming labs, and deadlines.
 
 ## Planned Features
 
-- View assignments
+- View assignments.
 - Add new assignments
 - Update assignments
 - Delete assignments
